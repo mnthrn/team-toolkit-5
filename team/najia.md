@@ -6,3 +6,6 @@ Interests:
 -Networks
 -Artificial Intelligence
 -Web Development
+
+Learning goals:
+I want to improve my programming skills and gain practical experience in collaborative software devlopment.
