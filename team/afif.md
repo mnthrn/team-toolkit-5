@@ -14,3 +14,15 @@ Hello! I am Afif Mahabub. I am pursuing a BSc in Computer Science and Engineerin
 - MySQL
 - Tailwind CSS
 - REST API
+
+
+## Projects
+
+- Book Vibe
+- Wanderlust
+- Student Dropout Risk Predictor System
+- Payoo MFS
+
+## My Role in This Team
+
+I am the Reviewer. I manage issues, review pull requests, and make sure every change is checked before it reaches main.
