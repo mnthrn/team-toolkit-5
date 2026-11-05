@@ -1,5 +1,5 @@
 def calculate_gpa():
-    print("===== GPA Calculator =====")
+    print("\n===== GPA Calculator =====")
 
     try:
         subjects = int(input("Enter number of subjects: "))
@@ -13,11 +13,12 @@ def calculate_gpa():
         for i in range(subjects):
             print("\nSubject", i + 1)
 
-            grade = float(input("Enter grade point (0.00 - 4.00): "))
+            while True:
+                grade = float(input("Enter grade point (0.00 - 4.00): "))
 
-            if grade < 0 or grade > 4:
+                if 0 <= grade <= 4:
+                    break
                 print("Invalid grade point! Enter between 0 and 4.")
-                return
 
             total_grade_points += grade
 
@@ -31,4 +32,4 @@ def calculate_gpa():
         print("Invalid input! Please enter numbers only.")
 
 
-calculate_gpa()
+
