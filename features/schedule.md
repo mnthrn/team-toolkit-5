@@ -1,1 +1,1 @@
-Project meeting:Sunday at 10 AM
+Project meeting:Sunday at 12 AM
