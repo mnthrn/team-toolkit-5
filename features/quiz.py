@@ -1,5 +1,5 @@
 def start_quiz():
-    print("===== Welcome to Quiz Game =====")
+    print("\n===== Welcome to Quiz Game =====")
 
     questions = [
         {
@@ -24,7 +24,7 @@ def start_quiz():
         },
         {
             "question": "4. What is the extension of a Python file?",
-            "options": [ "A. .java", "B. .html", "C. .py", "D. .cpp"],
+            "options": ["A. .java", "B. .html", "C. .py", "D. .cpp"],
             "answer": "C"
         },
         {
@@ -47,8 +47,7 @@ def start_quiz():
 
             if user_answer in ["A", "B", "C", "D"]:
                 break
-            else:
-                print("Invalid input! Please enter A, B, C, or D.")
+            print("Invalid input! Please enter A, B, C, or D.")
 
         if user_answer == q["answer"]:
             print("Correct answer!")
@@ -64,7 +63,3 @@ def start_quiz():
     print("Your Score:", score, "/", len(questions))
 
     print("Thank you for playing!")
-
-
-start_quiz()
-
