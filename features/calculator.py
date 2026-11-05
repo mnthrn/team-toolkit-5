@@ -1,32 +1,37 @@
 def calculator():
-    print("\n===== SIMPLE CALCULATOR =====")
+    while True:
+        print("\n===== SIMPLE CALCULATOR =====")
+        print("Type 'back' to return to the main menu.")
 
-    try:
-        num1 = float(input("Enter the first number: "))
-        operator = input("Enter an operator (+, -, *, /): ")
-        num2 = float(input("Enter the second number: "))
+        first = input("Enter the first number: ").strip()
+        if first.lower() == "back":
+            print("Returning to the main menu...")
+            break
 
-        if operator == "+":
-            result = num1 + num2
+        try:
+            num1 = float(first)
+            operator = input("Enter an operator (+, -, *, /): ").strip()
+            num2 = float(input("Enter the second number: "))
 
-        elif operator == "-":
-            result = num1 - num2
+            if operator == "+":
+                result = num1 + num2
+            elif operator == "-":
+                result = num1 - num2
+            elif operator == "*":
+                result = num1 * num2
+            elif operator == "/":
+                if num2 == 0:
+                    print("Error: Cannot divide by zero.")
+                    continue
+                result = num1 / num2
+            else:
+                print("Invalid operator.")
+                continue
 
-        elif operator == "*":
-            result = num1 * num2
+            print("Result:", result)
 
-        elif operator == "/":
-            if num2 == 0:
-                print("Error: Cannot divide by zero.")
-                return
-            result = num1 / num2
+        except ValueError:
+            print("Invalid input. Please enter numbers only.")
 
-        else:
-            print("Invalid operator.")
-            return
 
-        print("Result:", result)
-
-    except ValueError:
-        print("Invalid input. Please enter numbers only.")
 
