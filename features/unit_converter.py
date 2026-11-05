@@ -9,7 +9,7 @@ def unit_converter():
         print("6. Fahrenheit to Celsius")
         print("7. Back to Main Menu")
 
-        choice = input("Choose a conversion (1-7): ")
+        choice = input("Choose a conversion (1-7): ").strip()
 
         if choice == "7":
             print("Returning to the main menu...")
@@ -23,29 +23,20 @@ def unit_converter():
             value = float(input("Enter the value to convert: "))
 
             if choice == "1":
-                result = value * 1000
-                print(value, "kilometers =", result, "meters")
-
+                print(value, "kilometers =", round(value * 1000, 2), "meters")
             elif choice == "2":
-                result = value / 1000
-                print(value, "meters =", result, "kilometers")
-
+                print(value, "meters =", round(value / 1000, 2), "kilometers")
             elif choice == "3":
-                result = value * 1000
-                print(value, "kilograms =", result, "grams")
-
+                print(value, "kilograms =", round(value * 1000, 2), "grams")
             elif choice == "4":
-                result = value / 1000
-                print(value, "grams =", result, "kilograms")
-
+                print(value, "grams =", round(value / 1000, 2), "kilograms")
             elif choice == "5":
-                result = (value * 9 / 5) + 32
-                print(value, "Celsius =", result, "Fahrenheit")
-
+                print(value, "Celsius =", round((value * 9 / 5) + 32, 2), "Fahrenheit")
             elif choice == "6":
-                result = (value - 32) * 5 / 9
-                print(value, "Fahrenheit =", result, "Celsius")
+                print(value, "Fahrenheit =", round((value - 32) * 5 / 9, 2), "Celsius")
 
         except ValueError:
             print("Invalid input. Please enter a number.")
+
+
 
