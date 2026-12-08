@@ -9,3 +9,5 @@ Interests:
 
 Learning goals:
 I want to improve my programming skills and gain practical experience in collaborative software devlopment.
+
+My role is maintainer in this project.
